@@ -1,0 +1,84 @@
+{
+    "util": {
+        "enable_dbg_data_wr": true,
+        "local_ip": "192.168.1.4"
+    },
+    "log": {
+        "log_dir": "log-app.log",
+        "log_level": "info",
+        "console": true
+    },
+    "capability": {
+        "gb": true,
+        "gb_device": true,
+        "debug": true
+    },
+    "rtmp": {
+        "enable": true,
+        "listen": 1935,
+        "gop_cache": true
+    },
+    "fileplay": {
+        "enable": true,
+        "filename": "./data/in/h264.640x352_aac_31s.mp4"
+    },
+    "httpflv": {
+        "enable": true,
+        "listen": 8090,
+        "ssl_enable": false,
+        "listen_ssl": 8453,
+        "file_path": "./data/in",
+        "key_file": "./data/cert/server-key.pem",
+        "cert_file": "./data/cert/server-cert.pem"
+    },
+    "httpapi": {
+        "enable": true,
+        "listen": 38080,
+        "ssl_enable": true,
+        "listen_ssl": 38443,
+        "key_file": "./data/cert/server-key.pem",
+        "cert_file": "./data/cert/server-cert.pem"
+    },
+    "webrtc": {
+        "enable": true,
+        "ssl_enable": true,
+        "udp_port": 7000,
+        "candidate_ip": "",
+        "rtmp2rtc": true,
+        "rtc2rtmp": true,
+        "file2rtc": false,
+        "key_file": "./data/cert/server-key.pem",
+        "cert_file": "./data/cert/server-cert.pem"
+    },
+    "gbclient": {
+        "enable": true,
+        "listen_port": 5061,
+        "type": "TCP",
+        "sip_id": "34020000001110000003",
+        "sip_pwd": "12345678",
+        "srv_ip": "192.168.1.4",
+        "srv_port": 5060,
+        "srv_sip_id": "34020000002000000001",
+        "srv_sip_host": "3402000000",
+        "src_file": "./data/in/test.mp4"
+    },
+    "gbserver": {
+        "enable": true,
+        "listen_port": 5060,
+        "type": "TCP",
+        "sip_id": "34020000002000000001",
+        "sip_pwd": "12345678",
+        "media_transport": "TCP",
+        "tcp_module": "PASSIVE",
+        "rtp_port": 9000
+    },
+    "websocket": {
+        "enable": true,
+        "listen": 12000
+    },
+    "hls": {
+        "enable": false,
+        "ts_duration": 5000,
+        "hls_path": "./hlsfiles"
+    }
+}

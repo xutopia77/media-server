@@ -1,0 +1,232 @@
+# Language: None, Cpp, Java, JavaScript, ObjC, Proto, TableGen, TextProto
+Language: Cpp
+
+# Based on coding style, optional:
+# - LLVM: https://llvm.org/docs/CodingStandards.html
+# - Google: https://google.github.io/styleguide/cppguide.html
+# - Chromium: https://chromium.googlesource.com/chromium/src/+/refs/heads/main/styleguide/styleguide.md
+# - Mozilla: https://firefox-source-docs.mozilla.org/code-quality/coding-style/index.html
+# - WebKit: https://www.webkit.org/coding/coding-style.html
+# - Microsoft: https://docs.microsoft.com/en-us/visualstudio/ide/editorconfig-code-style-settings-reference
+# - GNU: https://www.gnu.org/prep/standards/standards.html
+# - InheritParentConfig: Inherit the coding style of the parent directory, if any. Not a real coding style.
+# - None: Do not use, i.e., automatic configuration, which means custom content in this file.
+# BasedOnStyle: LLVM
+
+# Offset for access specifiers (public, private, etc.)
+AccessModifierOffset: -4
+
+# Alignment after open brackets (parentheses, angle brackets, square brackets): Align, DontAlign, AlwaysBreak (always break after open bracket)
+# Alignment after open brackets (including parentheses/braces/angle brackets), Align is recommended
+# - Align: For open brackets, i.e., in case of line breaks, the wrapped parameters align with the open bracket. Recommended.
+# - DontAlign: Do not align with the open bracket, i.e., use the configured indentation on line breaks.
+# - AlwaysBreak: Always break, i.e., the first parameter is not allowed to stay on the same line as the bracket. Forces a line break and uses the configured indentation.
+# - BlockIndent: Same as AlwaysBreak, with one extra operation: if parameters do not fit on one line, the closing bracket will be on the next line.
+AlignAfterOpenBracket: Align
+
+# Align all equal signs in consecutive assignments
+AlignConsecutiveAssignments: false
+
+# Align all declared variable names in consecutive declarations
+AlignConsecutiveDeclarations: false
+
+# Right-align the backslashes for escaped line breaks (using backslashes to break lines)
+AlignEscapedNewlines: Right
+
+# Horizontally align operands of binary and ternary expressions
+AlignOperands: true
+
+# Align consecutive trailing comments
+AlignTrailingComments: true
+
+# Do not allow all parameters of a function declaration to be placed on the next line
+AllowAllParametersOfDeclarationOnNextLine: false
+
+# Do not allow short blocks on a single line
+AllowShortBlocksOnASingleLine: false
+
+# Allow short case labels on a single line
+AllowShortCaseLabelsOnASingleLine: false
+
+# Allow short functions on a single line: None, InlineOnly (defined in class), Empty (empty function), Inline (defined in class, empty function), All
+AllowShortFunctionsOnASingleLine: Inline
+
+# Allow short if statements on a single line
+AllowShortIfStatementsOnASingleLine: true
+
+# Allow simple lambda expressions on a single line.
+AllowShortLambdasOnASingleLine: false
+
+# Allow short loops on a single line
+AllowShortLoopsOnASingleLine: false
+
+# Always break after return type: None, All, TopLevel (top-level functions, excluding functions in classes),
+# AllDefinitions (all definitions, excluding declarations), TopLevelDefinitions (all top-level function definitions)
+AlwaysBreakAfterReturnType: None
+
+# Always break before multiline string literals
+AlwaysBreakBeforeMultilineStrings: false
+
+# Always break after template declaration
+AlwaysBreakTemplateDeclarations: true
+
+# false means function arguments are either all on the same line or each on its own line
+BinPackArguments: true
+
+# false means all parameters are either all on the same line or each on its own line
+BinPackParameters: true
+
+# Brace wrapping. Only valid when BreakBeforeBraces is set to Custom.
+BraceWrapping:
+  # After class definition
+  AfterClass: false
+  # After control statement
+  AfterControlStatement: false
+  # After enum definition
+  AfterEnum: false
+  # After function definition
+  AfterFunction: false
+  # After namespace definition
+  AfterNamespace: false
+  # After struct definition
+  AfterStruct: false
+  # After union definition
+  AfterUnion: false
+  # After extern block
+  AfterExternBlock: false
+  # Before catch
+  BeforeCatch: false
+  # Before else
+  BeforeElse: true
+  # Indent braces
+  IndentBraces: false
+  # Split empty function
+  SplitEmptyFunction: false
+  # Split empty record
+  SplitEmptyRecord: false
+  # Split empty namespace
+  SplitEmptyNamespace: false
+
+# Break before binary operators: None (break after operator), NonAssignment (break before non-assignment operators), All (break before operators)
+BreakBeforeBinaryOperators: NonAssignment
+
+# Break before braces: Attach (always attach braces to surrounding context), Linux (similar to Attach except for functions, namespaces, and class definitions),
+# Mozilla (similar to Attach except for enums, functions, and record definitions), Stroustrup (similar to Attach except for function definitions, catch, and else),
+# Allman (always break before braces), GNU (always break before braces, with extra indentation for control statement braces), WebKit (break before functions), Custom
+# Note: Statement blocks are also considered functions here.
+BreakBeforeBraces: Custom
+
+# Break before ternary operators
+BreakBeforeTernaryOperators: false
+
+# Break after the colon in constructor initializers
+BreakConstructorInitializers: AfterColon
+
+#BreakInheritanceList: AfterColon
+
+BreakStringLiterals: false
+
+# Column limit, 0 means no limit
+ColumnLimit: 118
+
+CompactNamespaces: true
+
+# Constructor initializer list is either all on one line or one per line
+ConstructorInitializerAllOnOneLineOrOnePerLine: true
+
+# Indentation width for constructor initializer list
+ConstructorInitializerIndentWidth: 4
+
+# Indentation width for continuation lines
+ContinuationIndentWidth: 4
+
+# Remove spaces after { and before } in C++11 braced list initialization
+Cpp11BracedListStyle: true
+
+# Derive pointer and reference alignment from the most common style
+DerivePointerAlignment: false
+
+# Fix namespace comments
+FixNamespaceComments: true
+
+# Indent case labels
+IndentCaseLabels: false
+
+IndentPPDirectives: None
+
+# Indent width
+IndentWidth: 4
+
+# Indent function names of function declarations or definitions when the return type is wrapped
+IndentWrappedFunctionNames: false
+
+# Keep empty lines at the start of blocks
+KeepEmptyLinesAtTheStartOfBlocks: false
+
+# Maximum number of consecutive empty lines to keep
+MaxEmptyLinesToKeep: 1
+
+# Namespace indentation: None, Inner (indent contents of nested namespaces), All
+NamespaceIndentation: None
+
+# Pointer and reference alignment: Left, Right, Middle
+PointerAlignment: Right
+
+# Allow reflowing comments
+ReflowComments: false
+
+# Allow sorting #include
+SortIncludes: false
+
+# Allow sorting using declarations
+SortUsingDeclarations: false
+
+# Add space after C-style cast
+SpaceAfterCStyleCast: false
+
+# Add space after Template keyword
+SpaceAfterTemplateKeyword: true
+
+# Add space before assignment operators
+SpaceBeforeAssignmentOperators: true
+
+# SpaceBeforeCpp11BracedList: true
+
+# SpaceBeforeCtorInitializerColon: true
+
+# SpaceBeforeInheritanceColon: true
+
+# Add a space before open parentheses: Never, ControlStatements, Always
+SpaceBeforeParens: ControlStatements
+
+# SpaceBeforeRangeBasedForLoopColon: true
+
+# Add space inside empty parentheses
+SpaceInEmptyParentheses: false
+
+# Number of spaces before trailing comments (only applies to //)
+SpacesBeforeTrailingComments: 1
+
+# Add space after < and before > in angle brackets
+SpacesInAngles: false
+
+# Add space inside C-style cast parentheses
+SpacesInCStyleCastParentheses: false
+
+# Add spaces inside container literals (ObjC and JavaScript arrays and dictionaries, etc.)
+SpacesInContainerLiterals: true
+
+# Add space after ( and before ) in parentheses
+SpacesInParentheses: false
+
+# Add space after [ and before ] in square brackets. Does not affect lambda expressions and unsized array declarations.
+SpacesInSquareBrackets: false
+
+# Standard: Cpp03, Cpp11, Auto
+Standard: Cpp11
+
+# Tab width
+TabWidth: 4
+
+# Use tab character: Never, ForIndentation, ForContinuationAndIndentation, Always
+UseTab: Never
